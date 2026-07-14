@@ -1,0 +1,368 @@
+/* ==========================================================
+   RESPONSIVE.CSS
+   Landing Page - Corretora
+========================================================== */
+
+
+/* ==========================================================
+   NOTEBOOKS
+   até 1200px
+========================================================== */
+
+@media (max-width: 1200px) {
+
+    .hero__logo img {
+        max-width: 600px;
+    }
+
+    .hero__secondary-logo img {
+        max-width: 280px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+}
+
+
+/* ==========================================================
+   TABLETS HORIZONTAIS
+   até 992px
+========================================================== */
+
+@media (max-width: 992px) {
+
+    section {
+        padding: 5rem 0;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero__logo img {
+        max-width: 520px;
+    }
+
+    .hero__secondary-logo {
+
+        margin-bottom: 6rem;
+
+    }
+
+    .hero__secondary-logo img {
+        max-width: 240px;
+    }
+
+    .services-grid {
+
+        grid-template-columns: repeat(3, 1fr);
+
+    }
+
+    /* =========================
+       CONTATO
+    ========================= */
+
+    .contact__content {
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+    }
+
+    .contact-card {
+
+        padding: 28px;
+
+    }
+
+    .contact-map iframe {
+
+        min-height: 350px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   TABLETS VERTICAIS
+   até 768px
+========================================================== */
+
+@media (max-width:768px) {
+
+    .container {
+
+        padding: 0 20px;
+
+    }
+
+    .hero {
+
+        padding-top: 40px;
+
+    }
+
+    .hero__content {
+
+        gap: 20px;
+
+    }
+
+    .hero__logo img {
+
+        max-width: 420px;
+
+    }
+
+    .hero__secondary-logo {
+
+        margin-bottom: 4rem;
+
+    }
+
+    .hero__secondary-logo img {
+
+        max-width: 210px;
+
+    }
+
+    .hero__services h2 {
+
+        font-size: 1.7rem;
+
+    }
+
+    .services-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 18px;
+
+    }
+
+    .service-card {
+
+        min-height: 160px;
+
+        padding: 1.5rem;
+
+    }
+
+    .service-card img {
+
+        width: 54px;
+
+        height: 54px;
+
+    }
+
+    /* =========================
+       CONTATO
+    ========================= */
+
+    .contact__content {
+
+        gap: 2rem;
+
+    }
+
+    .contact-card {
+
+        padding: 25px;
+
+    }
+
+    .contact-card__title {
+
+        margin-bottom: 20px;
+
+    }
+
+    .contact-card__icon {
+
+        width: 46px;
+
+        height: 46px;
+
+    }
+
+    .contact-card__icon i {
+
+        font-size: 1.2rem;
+
+    }
+
+    .contact-card h2 {
+
+        font-size: 1.25rem;
+
+    }
+
+    .contact-map iframe {
+
+        min-height: 320px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   SMARTPHONES
+   até 576px
+========================================================== */
+
+@media (max-width:576px) {
+
+    section {
+
+        padding: 4rem 0;
+
+    }
+
+    .hero {
+
+        padding-top: 20px;
+
+    }
+
+    .hero__logo img {
+
+        max-width: 320px;
+
+    }
+
+    .hero__secondary-logo {
+
+        margin-bottom: 3rem;
+
+    }
+
+    .hero__secondary-logo img {
+
+        max-width: 180px;
+
+    }
+
+    .hero__services h2 {
+
+        font-size: 1.5rem;
+
+    }
+
+    .services-grid {
+
+        gap: 15px;
+
+    }
+
+    .service-card {
+
+        min-height: 140px;
+
+        padding: 1.2rem;
+
+    }
+
+    .service-card img {
+
+        width: 46px;
+
+        height: 46px;
+
+    }
+
+    .service-card h3 {
+
+        font-size: .9rem;
+
+    }
+
+    /* =========================
+       CONTATO
+    ========================= */
+
+    .contact-card {
+
+        padding: 22px;
+
+    }
+
+    .contact-card__title {
+
+        margin-bottom: 18px;
+
+    }
+
+    .contact-card__icon {
+
+        width: 42px;
+
+        height: 42px;
+
+        margin-right: 12px;
+
+    }
+
+    .contact-card__icon i {
+
+        font-size: 1.1rem;
+
+    }
+
+    .contact-card h2 {
+
+        font-size: 1.15rem;
+
+    }
+
+    .contact-card p {
+
+        font-size: .95rem;
+
+    }
+
+    .instagram-link {
+
+        font-size: .95rem;
+
+    }
+
+    .contact-map iframe {
+
+        min-height: 260px;
+
+    }
+
+    .footer p {
+
+        font-size: .85rem;
+
+    }
+
+    .whatsapp-button {
+
+        width: 58px;
+
+        height: 58px;
+
+        right: 20px;
+
+        bottom: 20px;
+
+    }
+
+    .whatsapp-button img {
+
+        width: 30px;
+
+        height: 30px;
+
+    }
+
+}
